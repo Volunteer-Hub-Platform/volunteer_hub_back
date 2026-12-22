@@ -24,7 +24,7 @@ The proposal's survey included 22 respondents. Its findings are useful for defin
 
 - **Runtime:** Node.js
 - **Web framework:** Express.js
-- **Database:** MySQL
+- **Database:** PostgrSQL
 - **API style:** REST over JSON
 - **Version control and CI:** GitHub and GitHub Actions
 
@@ -42,7 +42,7 @@ Volunteer / NGO / Administrator
       Node.js + Express API
               |
               v
-          MySQL Database
+          PostgrSQL Database
 ```
 
 The frontend should communicate with the backend through API requests. The backend must validate requests, enforce authentication and permissions, apply application rules, and return consistent JSON responses. The database must only be accessed by the backend, never directly by browser code.
@@ -177,7 +177,7 @@ When code is added, configure the project's scripts and GitHub Actions to run th
 | Member | Focus |
 |---|---|
 | BOREY MOEUN | Team coordination, repository workflow, CI/deployment support, and frontend/backend integration |
-| SA EM SROMEM | MySQL design, backend APIs, authentication, validation, application logic, and NGO/admin permissions |
+| SA EM SROMEM | PostgrSQL design, backend APIs, authentication, validation, application logic, and NGO/admin permissions |
 | Tata Tha | Frontend pages and forms, responsive UI, and API integration |
 
 These are focus areas rather than strict boundaries. The team should review each other's work, test complete user flows, and document API and database decisions.
